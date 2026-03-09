@@ -1,13 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { NgIf } from '@angular/common';
-import {CommonModule} from '@angular/common';
+import { CommonModule } from '@angular/common';
 import {usersModel} from './Models/usersModel';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [FormsModule, NgIf, CommonModule],
+  imports: [FormsModule, CommonModule],
   templateUrl: './app.html',
   styleUrls: ['./app.css']
 })
